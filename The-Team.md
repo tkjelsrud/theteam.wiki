@@ -35,3 +35,6 @@ Ideas
 * Office romance, between teams, cards swapped
 * Digital fails, unable to use tools, now on paper
 * Cyber attacks, malware, gave away passwords
+
+
+https://www.shutterstock.com/image-vector/office-furniture-equipment-pixel-art-old-1146576368?irclickid=VLe1AdVGRxyOTotwUx0Mo3EAUkEV1%3ASAC2Yt1U0&irgwc=1&utm_medium=Affiliate&utm_campaign=Viglink%20Primary&utm_source=27795&utm_term=&c3ch=Affiliate&c3nid=IR-27795
