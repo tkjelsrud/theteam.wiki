@@ -23,7 +23,7 @@ Top Mng decision: when top management intervenes, its never good. They can affec
 * Major deliverable, can be good, but pressure is on, if you don't get help and deliver, you get issues (-hap). One team is lead on this, and if you have already pissed off other teams, maybe they wont pitch in. The main team gets most of the damage. If resolved, gives most bonus to main team, some to helping teams. Typical 2-3 teams work together. If 5 players total, this does not involve everyone.
 * Meaningless work, 1 person is now locked in this column sorting paper clips for 1-3 rounds (basically, he is useless, no production)
 * Performance reviews, 1 person spend 1 day in HR
-* The reorg, this is really bad and diruptive, can lead to absence or burnouts
+* The reorg, this is really bad and disruptive, can lead to absence or burnouts
 
 Mng praise
 * Like decision, but more positive. Only for the team(s) that did something well. Will also protect them from negatives in above decision. Reason for getting praise instead of decision can be "helping out" (mng always notises) or being the most productive.
