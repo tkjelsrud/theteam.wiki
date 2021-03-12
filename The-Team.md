@@ -31,21 +31,27 @@ Global events are management decisions. Nobody understands why the decided.
 * The workshop, like meeting but 2 people from every other team (heavy)
 
 Attributes
-* Inspiration, ...
-* Grumpyness, -1 happieness every round, if in meetings, spread to other teams
-* Sickness, like grumpyness but can lead to absence
+* Inspiration, +1 happiness every round
+* Grumpiness, -1 happiness every round, if in meetings, spread to other teams
+* Sickness, like grumpiness but can lead to absence
+* Intern, +1 person 1-3 weeks (temporary)
+
+Triggered events
+* Production 0 this week, mng decision & -1 happiness
+* Happiness 0 this week, 1 absent & +1 happiness
+* Inspiration <some threshold>, chance to get mng praise
 
 Tactics
-* Watercooler, 1 person from every team is stuck all day, management stops this from happening (pr team)
+* Water-cooler, 1 person from every team is stuck all day, management stops this from happening (pr team)
 * Install (Fax machine, pc, whiteboard). Person placed: +2 produce
 * Vending machine, +2 hap / round
+* Sleep under desks (heavy), +3 product, -2 happiness possible burnouts
 
 Ideas
 * Fax machine, improve something
-* Whiteboard, coordination
 * Virus, affect to yourself (and other team?), sick members get temporary leave
 * The agile framework, now everything is better
-* Sleep under desks, improve productivity, burnouts
+
 * Burnouts, people burn out and get sick
 * Software delivery that has a lot of bugs, "donate it"
 * Consultants (McKinsey), go in and create powerpoints, creates meetings
