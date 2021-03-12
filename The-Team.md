@@ -12,6 +12,8 @@ Each turn consist of a organization event (affects all teams), choosing action (
 Maybe that you have team members and you assign them duties, balancing production vs mischief
 Productions need collaboration, get additional points.
 
+Major deliveries require several team effort. Requests come in to team in the backlog. They probably want to work with teams that are nice.
+
 Global events are management decisions. Nobody understands why the decided.
 
 Ideas
