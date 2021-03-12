@@ -15,6 +15,8 @@ Ideas
 * Vending machine, improve something
 * Whiteboard, coordination
 * The agile framework, now everyhing is better
+* Sleep under desks, improve productivity, burnouts
+* Burnouts, people burn out and get sick
 * Consultants (McKinsey), go in and create powerpoints
 * Outsourcing, people scared
 * The PC, its shared, but allows to enter internet
