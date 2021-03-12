@@ -30,7 +30,7 @@ External or Neutral event (this happens if no other event triggers, eg every rou
 * Major financial events
 * Virus outbreak (one or more team) gets virus after 1-3 rounds
 
-Top Mng decision: when top management intervenes, its never good. They can affect all teams and always require results. "Major deliveries" require several/cross team effort.
+Top Mng decision: when top management intervenes, its never good. THis happens because overall performance is low, or because negative effects are cascading. Mng decisions can affect all teams and always require results. "Major deliveries" require several/cross team effort.
 * Major deliverable, can be good, but pressure is on, if you don't get help and deliver, you get issues (-hap). One team is lead on this, and if you have already pissed off other teams, maybe they wont pitch in. The main team gets most of the damage. If resolved, gives most bonus to main team, some to helping teams. Typical 2-3 teams work together. If 5 players total, this does not involve everyone.
 * Meaningless work, 1 person is now locked in this column sorting paper clips for 1-3 rounds (basically, he is useless, no production)
 * Performance reviews, 1 person spend 1 day in HR
