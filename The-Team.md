@@ -7,7 +7,7 @@ Style: Outdated/retro teams. Archive cabinet team. Support teams support team. L
 
 Goal: teams aim to get the most deliveries and earn the most value for the company: The CEO gets millions and you get a facebook post (value win) OR the teams is so great that you break out, build your own start up and drive the old company bankrupt (happiness win). Most lazy award (produced least), you had a good life. Most mischief.
 
-Each turn consist of 0-1 organisation event (affects all teams), choosing actions (placing team members), balancing production vs coordination (a form of defence) vs tactics/mischief (offence). Some work tasks may require help from other teams.
+Each turn consist of 0-1 organisation event (affects all teams), choosing actions (placing team members): balancing production vs coordination (a form of defence) vs tactics/mischief (offence). Some work tasks may require help from other teams.
 
 Main screen is shown as a table or simple 8bit office layout, you drag/drop 3-4 team members to the areas (columns/rows). Major deliveries (cross team) become new column. Crisis become new columns (working them down to remove, if you don't: consequences). Everyone starts with the normal columns: management, production.
 
