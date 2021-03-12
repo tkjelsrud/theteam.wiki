@@ -25,7 +25,7 @@ Main screen is shown as a table or simple 8bit office layout, you drag/drop 3-4 
 **2x Tactics/cards area** (cards, will change over time), these give you bonuses or affect play. They shift after 1-3 turns, or you can "trash" it and a new appears next round. Other fixed options: offer assistance (you lend a person out to other team).
 
 ### End-of turn calculation/status and event
-After all actions; production is summarized and a performance/calculator screen with managers are shown. Are they happy or do they need to make decisions...? Next round (work week) begins with the management decision/praise if any.
+After all action. A quick animation scrolls through 5-7 days week. The days represent work done and some crude animations, but need not have any other effects as actions are week based. End-of-week production is summarized and a performance/calculator screen with managers are shown. Are they happy or do they need to take action...? Next round (work week) begins with the management decision/praise if any.
 
 No major events. Your teams did ok. Mng did not intervene, but you got no praise either. However, this triggers major/external event (should probably be default, what happens most often).
 
