@@ -13,7 +13,7 @@ Main screen is shown as a table or simple 8bit office layout, you drag/drop 3-4 
 
 Column 1: Management, your own char is best at this (+1) but anyone can be placed here. Does not directly create value but gives some benefits. Works as a kind of defence, if nobody is on the management post, you are more vulnerable to negative effects.
 Column 2: Production, place here to earn value points "deliver packages". 1=2p, 2=3p, 3=4p This is the standard choice.
-Below columns are tactics (cards, will change over time), these give you bonuses or affect play. They shift after 1-3 turns, or you can "trash" it and a new appears next round.
+Below columns are tactics (cards, will change over time), these give you bonuses or affect play. They shift after 1-3 turns, or you can "trash" it and a new appears next round. Other fixed options: offer assistance (you lend a person out to other team).
 
 After all actions; production is summarized and a performance/calculator screen with managers are shown. Are they happy or do they need to make decisions...? Next round begins with the management decision/praise if any.
 
@@ -56,14 +56,13 @@ Concepts
 * Burnout, like absense but even worse (however, not permanent)
 * Meaningless work (mng decision), you have to work it (one gets stuck 1-2 weeks)
 * Virus, affect to yourself (and other team?), sick members get temporary leave
-* The agile framework, now everything is better
-* Burnouts, people burn out and get sick
-* Software delivery that has a lot of bugs, "donate it"
-* Consultants (McKinsey), go in and create powerpoints, creates meetings
+* The agile framework, now everything is better, and leads to workshops
+* Software delivery that has a lot of bugs, "donate it" to other teams to make them resolve it 
+* Mngt Consultants, when linked to a team; go in and create powerpoints, creates meetings and disturb work
 * Outsourcing, people scared, recudes happiness
 * Espionage, offer assistance, taking credit, steal from teams (production or inventory or office supplies)
 * Office rage, destroy other team inventory (pc or perk)
-* Office romance, between teams, (you loose a person, but so does other team, 1 round)
+* Office romance, between teams, (you loose a person, but so does other team, 1 round they are making out), who is completely random
 * Steamy office romance, other person looses 2 rounds (heavy)
 * Digital fails, unable to use tools, now on paper, loose production
 * Cyber attacks, malware, gave away passwords
