@@ -32,31 +32,32 @@ Global events are management decisions. Nobody understands why the decided.
 
 Attributes
 * Inspiration, +1 happiness every round
-* Grumpiness, -1 happiness every round, if in meetings, spread to other teams
+* Conflicts, -1 happiness every round, if in meetings, spread to other teams
 * Sickness, like grumpiness but can lead to absence
 * Intern, +1 person 1-3 weeks (temporary)
 
 Triggered events
 * Production 0 this week, mng decision & -1 happiness
 * Happiness 0 this week, 1 absent & +1 happiness
-* Inspiration : <some threshold>, chance to get mng praise
+* Inspiration 4+ productivity this week, chance to get mng praise
+* Long hours, possible burnouts
 
 Tactics
 * Water-cooler, 1 person from every team is stuck all day, management stops this from happening (pr team)
-* Install (Fax machine, pc, whiteboard). Person placed: +2 produce
+* New supplies (Fax machine, pc, whiteboard). Person placed: +2 produce
 * Vending machine, +2 hap / round
 * Sleep under desks (heavy), +3 product, -2 happiness possible burnouts
+* Fooseball, happiness +2
+* Home office, prod +2, hap +1, not affected by sickness
+* Office politics, ...
 
 Ideas
-* Fax machine, improve something
 * Virus, affect to yourself (and other team?), sick members get temporary leave
 * The agile framework, now everything is better
-
 * Burnouts, people burn out and get sick
 * Software delivery that has a lot of bugs, "donate it"
 * Consultants (McKinsey), go in and create powerpoints, creates meetings
 * Outsourcing, people scared, recudes happiness
-* The PC, its shared, but allows to enter internet, increase production 3 turns
 * Espionage, offer assistance, taking credit, steal from teams (production or inventory or office supplies)
 * Office rage, destroy other team inventory (pc or perk)
 * Office romance, between teams, (you loose a person, but so does other team, 1 round)
