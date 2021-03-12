@@ -35,6 +35,7 @@ Attributes
 * Conflicts, -1 happiness every round, if in meetings, spread to other teams
 * Sickness, like grumpiness but can lead to absence
 * Intern, +1 person 1-3 weeks (temporary)
+* Reorg, -1 happiness every round, ...
 
 Triggered events
 * Production 0 this week, mng decision & -1 happiness
@@ -53,6 +54,7 @@ Tactics
 * Offer assistance, -1 person (1 week), spreads affects, get inspiration +1 happiness
 
 Ideas
+* Meaningless work (mng decision), you have to work it (one gets stuck 1-2 weeks)
 * Virus, affect to yourself (and other team?), sick members get temporary leave
 * The agile framework, now everything is better
 * Burnouts, people burn out and get sick
