@@ -46,7 +46,7 @@ Triggered events, based on all teams performance
 
 Tactics (cards, exchangeable over time)
 * Water-cooler, 1 person from every team is stuck all day discussing and chatting. Teams with management excluded
-* New supplies (different versions: Fax machine, pc, whiteboard, automatic stapler). Increases production this round for this team.
+* New supplies (different versions: Fax machine, pc, whiteboard, automatic stapler). Place here to unlock/install an improvement to production for x rounds (2-3 typically)
 * Vending machine, +2 hap / round
 * Sleep under desks (heavy), +3 product, -2 happiness, possible burnouts
 * Foosball, happiness +2
