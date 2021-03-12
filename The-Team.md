@@ -15,7 +15,9 @@ Column 1: Management, your own char is best at this (+1) but anyone can be place
 Column 2: Production, place here to earn value points "deliver packages". 1=2p, 2=3p, 3=4p This is the standard choice.
 Below columns are tactics (cards, will change over time), these give you bonuses or affect play. They shift after 1-3 turns, or you can "trash" it and a new appears next round. Other fixed options: offer assistance (you lend a person out to other team).
 
-After all actions; production is summarized and a performance/calculator screen with managers are shown. Are they happy or do they need to make decisions...? Next round begins with the management decision/praise if any.
+After all actions; production is summarized and a performance/calculator screen with managers are shown. Are they happy or do they need to make decisions...? Next round (work week) begins with the management decision/praise if any.
+
+No major events. Your teams did ok. Mng did not intervene, but you got no praise either.
 
 Top Mng decision: when top management intervenes, its never good. They can affect all teams and always require results. "Major deliveries" require several/cross team effort.
 * Major deliverable, can be good, but pressure is on, if you don't get help and deliver, you get issues (-hap). One team is lead on this, and if you have already pissed off other teams, maybe they wont pitch in. The main team gets most of the damage. If resolved, gives most bonus to main team, some to helping teams. Typical 2-3 teams work together. If 5 players total, this does not involve everyone.
