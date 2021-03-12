@@ -27,7 +27,7 @@ Top Mng decision: when top management intervenes, its never good. They can affec
 Mng praise
 * Like decision, but more positive. Only for the team that did something well. Will also protect them from negatives in above decision.
 
-Attributes
+Attributes "tags" shown on a players main screen, can affect results this round, and some effects can be transmitted to other teams
 * Inspiration, +1 happiness every round
 * Conflicts, -1 happiness every round, if in meetings, spread to other teams
 * Sickness, like grumpiness but can lead to absence
