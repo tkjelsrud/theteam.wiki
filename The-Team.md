@@ -11,6 +11,11 @@ OR the teams is so great that you break out, build your own start up and drive t
 Each turn consist of a organization event (affects all teams), choosing action (card)
 
 Ideas
-Office romance, between teams, cards swapped
-Digital fails, unable to use tools, now on paper
-Cyber attacks, malware, gave away passwords
+* Fax machine, improve something
+* Vending machine, improve something
+* The PC, its shared, but allows to enter internet
+* Espionage, taking credit, steal from teams
+* Office rage, destroy other team inventory
+* Office romance, between teams, cards swapped
+* Digital fails, unable to use tools, now on paper
+* Cyber attacks, malware, gave away passwords
