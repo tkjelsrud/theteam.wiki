@@ -26,7 +26,7 @@ Top Mng decision: when top management intervenes, its never good. They can affec
 * The reorg, this is really bad and diruptive, can lead to absence or burnouts
 
 Mng praise
-* Like decision, but more positive. Only for the team that did something well. Will also protect them from negatives in above decision. Reason for getting praise instead of decision can be "helping out" (mng always notises) or being the most productive.
+* Like decision, but more positive. Only for the team(s) that did something well. Will also protect them from negatives in above decision. Reason for getting praise instead of decision can be "helping out" (mng always notises) or being the most productive.
 
 Attributes "tags" shown on a players main screen, can affect results this round, and some effects can be transmitted to other teams
 * Inspiration, +1 happiness every round
