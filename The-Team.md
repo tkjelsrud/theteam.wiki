@@ -21,7 +21,7 @@ Main screen is shown as a table or simple 8bit office layout, you drag/drop 3-4 
 
 **(Option; Column 3, 4 Support, Slack)** Not sure, additional columns to indicate other type of work that may not be required (support), but can lead to customer outrage if not covered long term. Slack would be happiness increment column (no production).
 
-**0-2 Additional columns** can be Major deliveries or Crisis or Security incidents that has to be "resolved" or consequences. Additional columns can also be meetings, absense or events that "lock" one or more team members in so they are not usable this round.
+**0-2 Additional columns** can be Major deliveries or Crisis or Security incidents that has to be "resolved" or consequences. Additional columns can also be meetings, absense or events that "lock" one or more team members in so they are not usable this round. Very bad crisis may also overwrite production column, indicate that you cannot do normal work (also uses less space so even more bad stuff can be present).
 
 **2x Tactics/cards area** (cards, will change over time), these give you bonuses or affect play. They shift after 1-3 turns, or you can "trash" it and a new appears next round. Other fixed options: offer assistance (you lend a person out to other team).
 
