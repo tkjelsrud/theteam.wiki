@@ -15,7 +15,7 @@ Column 1: Management, your own char is best at this (+1) but anyone can be place
 Column 2: Production, place here to earn value points "deliver packages". 1=2p, 2=3p, 3=4p
 Below columns are tactics (cards), these give you bonuses or affect play. They shift after 1-3 turns, or you can "trash" it and a new appears next round.
 
-After all actions; production is summarized and a performance/calculator screen with managers are shown. Are they happy or do they need to make decisions...?
+After all actions; production is summarized and a performance/calculator screen with managers are shown. Are they happy or do they need to make decisions...? Next round begins with the management decision/praise if any.
 
 Mng decision: when management intervenes, its never good. They can affect all teams and always require results. "Major deliveries" require several/cross team effort.
 * Major deliverable, can be good, but pressure is on, if you don't get help and deliver, you get issues (-hap)
