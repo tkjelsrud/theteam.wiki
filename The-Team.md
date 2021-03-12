@@ -12,32 +12,34 @@ You can scroll to see other players office layout as well (worker placement), al
 ### Main turn actions (worker placement)
 Choosing actions (placing team members) within ~20 seconds (game configurable): balancing production vs coordination (a form of defence) vs tactics/mischief (offence). Some work tasks may require help from other teams.
 
-Main screen is shown as a table or simple 8bit office layout, you drag/drop 3-4 team members to the areas (columns/rows). Everyone starts with the normal columns: management, production (more than 1 can be here). New columns can appear because of events, like: Major deliveries (cross team) become new column. Crisis become new columns (working them down to remove, if you don't: consequences). 
+Main screen is shown as a table or simple 8bit office layout, you drag/drop 3-4 team members to the areas (columns/rows). Everyone starts with the normal columns: management, production (more than 1 can be here). New columns can appear because of events.
 
-Column 1: Management, does not directly create value but gives some benefits. Works as a kind of defence, if nobody is on the management post, you are more vulnerable to negative effects.
-Column 2: Production, place team member here to earn value points "deliver packages" end of round (1=2p, 2=3p, 3=4p). This is the standard choice.
-Below columns are tactics (cards, will change over time), these give you bonuses or affect play. They shift after 1-3 turns, or you can "trash" it and a new appears next round. Other fixed options: offer assistance (you lend a person out to other team).
+**Column 1: Management**, does not directly create value but gives some benefits. Works as a kind of defence, if nobody is on the management post, you are more vulnerable to negative effects.
+**Column 2: Production**, place team member here to earn value points "deliver packages" end of round (1=2p, 2=3p, 3=4p). This is the standard choice.
+**Additional columns** can be Major deliveries or Crisis or Security incidents that has to be "resolved" or consequences.
+
+**Tactics/cards area **(cards, will change over time), these give you bonuses or affect play. They shift after 1-3 turns, or you can "trash" it and a new appears next round. Other fixed options: offer assistance (you lend a person out to other team).
 
 ### End-of turn calculation/status and event
 After all actions; production is summarized and a performance/calculator screen with managers are shown. Are they happy or do they need to make decisions...? Next round (work week) begins with the management decision/praise if any.
 
 No major events. Your teams did ok. Mng did not intervene, but you got no praise either. However, this triggers major/external event (should probably be default, what happens most often).
 
-External or Neutral event (this happens if no other event triggers, eg every round = one event?). These events trigger happenings but may not be very positive or negative (at least not short-term)
+**External or Neutral event** (this happens if no other event triggers, eg every round = one event?). These events trigger happenings but may not be very positive or negative (at least not short-term)
 * Office/building/infrastructure related events
 * Non-events, typical everyday stuff masked as a major event, has no real effect but gets everyone's attention
 * Major weather events
 * Major financial events
 * Virus outbreak (one or more team) gets virus after 1-3 rounds
 
-Top Mng decision: when top management intervenes, its never good. THis happens because overall performance is low, or because negative effects are cascading. Mng decisions can affect all teams and always require results. "Major deliveries" require several/cross team effort.
+**Top Mng decision:** when top management intervenes, its never good. THis happens because overall performance is low, or because negative effects are cascading. Mng decisions can affect all teams and always require results. "Major deliveries" require several/cross team effort.
 * Major deliverable, can be good, but pressure is on, if you don't get help and deliver, you get issues (-hap). One team is lead on this, and if you have already pissed off other teams, maybe they wont pitch in. The main team gets most of the damage. If resolved, gives most bonus to main team, some to helping teams. Typical 2-3 teams work together. If 5 players total, this does not involve everyone.
 * Meaningless work, 1 person is now locked in this column sorting paper clips for 1-3 rounds (basically, he is useless, no production)
 * Performance reviews, 1 person spend 1 day in HR
 * Pay cuts, happiness decreases
 * The reorg, this is really bad and disruptive, can lead to absence or burnouts
 
-Mng praise ("smacks" on top of mng decision, signaling it overrides the negatives for your team)
+**Mng praise** ("smacks" on top of mng decision, signaling it overrides the negatives for your team)
 * Like decision, but more positive. Only for the team(s) that did something well. Will also protect them from negatives in above decision. Reason for getting praise instead of decision can be "helping out" (mng always notises) or being the most productive.
 
 ### Additional specification
