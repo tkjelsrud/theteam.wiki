@@ -39,11 +39,10 @@ Attributes "tags" shown on a players main screen, can affect results this round,
 * Reorg, -1 happiness every round, ...
 
 Triggered events, based on all teams performance
-* Production: 1+ team has 0 this week, %chance for mng decision & -1 happiness (all teams)
-* Happiness: 1+ team has 0 this week, % 1 absent|sick
-* Inspiration x total happiness, chance to get mng praise
-* Long hours, the total product is good but its taking its toll. Total production is over X, mng praise + possible burnouts
-* "No one is in the lead" 1+ team playing without managers, % change to get mng decision, +1 hap
+* Low/no production "weakest link": 1+ team has 0 this week, %chance for mng decision & -1 happiness (all teams)
+* Low/no happiness: 1+ team has 0 this week, % 1 absent|sick
+* High production, but low happiness "Long hours", the total product is good but its taking its toll. Total production is over X, mng praise + possible burnouts
+* "No one at the wheel" 1+ team playing without managers, % change to get mng decision, +1 hap
 
 Tactics (cards, exchangeable over time)
 * Water-cooler, 1 person from every team is stuck all day discussing and chatting. Teams with management excluded
