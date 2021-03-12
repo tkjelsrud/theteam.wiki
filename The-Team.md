@@ -37,11 +37,12 @@ Attributes
 * Intern, +1 person 1-3 weeks (temporary)
 * Reorg, -1 happiness every round, ...
 
-Triggered events
-* Production 0 this week, mng decision & -1 happiness
-* Happiness 0 this week, 1 absent & +1 happiness
-* Inspiration 4+ productivity this week, chance to get mng praise
-* Long hours, total production is over X, possible burnouts | praise
+Triggered events, based on all teams performance (not all),
+* Production one+ team has 0 this week, %chance for mng decision & -1 happiness (all teams)
+* Happiness one+ team has 0 this week, % 1 absent|sick
+* Inspiration total prod is x-y, chance to get mng praise
+* Long hours, total production is over X, mng praise + possible burnouts
+* No one is in the lead one+ team, % change to mng decision, +1 hap
 
 Tactics
 * Water-cooler, 1 person from every team is stuck all day, management stops this from happening (pr team)
