@@ -30,6 +30,11 @@ Global events are management decisions. Nobody understands why the decided.
 * The meeting, 1 person here means 1-2 other people get dragged out (other teams)
 * The workshop, like meeting but 2 people from every other team (heavy)
 
+Attributes
+* Inspiration, ...
+* Grumpyness, -1 happieness every round, if in meetings, spread to other teams
+* Sickness, like grumpyness but can lead to absence
+
 Tactics
 * Watercooler, 1 person from every team is stuck all day, management stops this from happening (pr team)
 * Install (Fax machine, pc, whiteboard). Person placed: +2 produce
