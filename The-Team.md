@@ -24,6 +24,9 @@ Mng decision: Major deliveries require several team effort. They probably want t
 The main responsible gets most credit, but will need help. The helpers also get a bonus, but if nobody helps, it cannot be completed. Times out and management event happens to the team (bad).
 
 Global events are management decisions. Nobody understands why the decided.
+* Major deliverable, can be good, but pressure is on, if you don't get help and deliver, you get issues (-hap)
+* Parked on the managers spot, 1 person spend 1 day in HR
+* 
 
 Ideas
 * Fax machine, improve something
@@ -35,14 +38,18 @@ Ideas
 * Sleep under desks, improve productivity, burnouts
 * Burnouts, people burn out and get sick
 * Software delivery that has a lot of bugs, "donate it"
-* Consultants (McKinsey), go in and create powerpoints
-* Outsourcing, people scared
-* The PC, its shared, but allows to enter internet
-* Espionage, taking credit, steal from teams
-* Office rage, destroy other team inventory
-* Office romance, between teams, cards swapped
-* Digital fails, unable to use tools, now on paper
+* Consultants (McKinsey), go in and create powerpoints, creates meetings
+* Outsourcing, people scared, recudes happiness
+* The PC, its shared, but allows to enter internet, increase production 3 turns
+* Espionage, offer assistance, taking credit, steal from teams (production)
+* Office rage, destroy other team inventory (pc or perk)
+* Office romance, between teams, (you loose a person, but so does other team, 1 round)
+* Steamy office romance, other person looses 2 rounds (heavy)
+* Digital fails, unable to use tools, now on paper, loose production
 * Cyber attacks, malware, gave away passwords
 
+* The meeting, 2-X people get pulled out to meet this day (also spreads disease), otherwise they just loose a turn
+* Offer assistance, temporary give dude to other player, that player gets production (but can get diseases, or spied), lead decision: can reject send home if sick (and someone is managing/protecting) if no manager the person is in the other persons team this round.
+* Corporate required training, one person sent away 1 round
 
 https://www.shutterstock.com/image-vector/office-furniture-equipment-pixel-art-old-1146576368?irclickid=VLe1AdVGRxyOTotwUx0Mo3EAUkEV1%3ASAC2Yt1U0&irgwc=1&utm_medium=Affiliate&utm_campaign=Viglink%20Primary&utm_source=27795&utm_term=&c3ch=Affiliate&c3nid=IR-27795
