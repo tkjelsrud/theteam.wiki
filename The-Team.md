@@ -11,7 +11,7 @@ Graphics is lofi 2d retro 8bit and to avoid/limit animations most things happeni
 
 You can scroll to see other players office layout as well (worker placement), although you don't see their tactics/cards or attributes.
 
-Each turn (also named round or "work week"), starts off with 0-1 organisation event (affects all teams, but can be different if someone played different strategies) Then: choosing actions (placing team members) within ~20 seconds (configurable): balancing production vs coordination (a form of defence) vs tactics/mischief (offence). Some work tasks may require help from other teams.
+Each turn (also named round or "work week"), starts off with 1 organisation/major/neutral/management event (affects all teams, but can be different if teams played different strategies or got different results) Then: choosing actions (placing team members) within ~20 seconds (configurable): balancing production vs coordination (a form of defence) vs tactics/mischief (offence). Some work tasks may require help from other teams.
 
 Main screen is shown as a table or simple 8bit office layout, you drag/drop 3-4 team members to the areas (columns/rows). Everyone starts with the normal columns: management, production (more than 1 can be here). New columns can appear because of events, like: Major deliveries (cross team) become new column. Crisis become new columns (working them down to remove, if you don't: consequences). 
 
