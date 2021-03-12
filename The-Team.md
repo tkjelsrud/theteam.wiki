@@ -10,6 +10,7 @@ Graphics is lofi 2d retro 8bit and to avoid/limit animations most things happeni
 You can scroll to see other players office layout as well (worker placement), although you don't see their tactics/cards or attributes.
 
 ### Main turn actions (worker placement)
+![](/tkjelsrud/theteam/wireframes/mainscreen-wire-1.png)
 Choosing actions (placing team members) within ~20 seconds (game configurable): balancing production vs coordination (a form of defence) vs tactics/mischief (offence). Some work tasks may require help from other teams.
 
 Main screen is shown as a table or simple 8bit office layout, you drag/drop 3-4 team members to the areas (columns/rows). Everyone starts with the normal columns: management, production (more than 1 can be here). New columns can appear because of events.
