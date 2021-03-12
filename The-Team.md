@@ -9,7 +9,7 @@ Goal: teams aim to get the most deliveries and earn the most value for the compa
 OR the teams is so great that you break out, build your own start up and drive the old company bankrupt.
 
 Each turn consist of a organization event (affects all teams), choosing action (card)
-Maybe that you have team members and you assign them duties, balancing production vs mischief
+Maybe that you have team members and you assign them duties, balancing production vs coordination (a form of defence) vs mischief (offence)
 Productions need collaboration, get additional points.
 
 Major deliveries require several team effort. Requests come in to team in the backlog. They probably want to work with teams that are nice.
