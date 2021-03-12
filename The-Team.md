@@ -30,17 +30,18 @@ Mng praise
 
 Attributes "tags" shown on a players main screen, can affect results this round, and some effects can be transmitted to other teams
 * Inspiration, +1 happiness every round
-* Conflicts, -1 happiness every round, if in meetings, spread to other teams
-* Sickness, like grumpiness but can lead to absence
-* Intern, +1 person 1-3 weeks (temporary)
+* Conflicts, -1 happiness every round, if in meetings/helping out/workshops, spread to other teams
+* Sickness/virus, like conflicts can be transmitted
+* Ponzi schemes or scams, similar like above, negative and can be transmitted
+* The intern, team now has +1 person 1-3 weeks (temporary)
 * Reorg, -1 happiness every round, ...
 
 Triggered events, based on all teams performance
-* Production one+ team has 0 this week, %chance for mng decision & -1 happiness (all teams)
-* Happiness one+ team has 0 this week, % 1 absent|sick
+* Production: 1+ team has 0 this week, %chance for mng decision & -1 happiness (all teams)
+* Happiness: 1+ team has 0 this week, % 1 absent|sick
 * Inspiration x total happiness, chance to get mng praise
 * Long hours, the total product is good but its taking its toll. Total production is over X, mng praise + possible burnouts
-* No one is in the lead one+ team, % change to mng decision, +1 hap
+* "No one is in the lead" 1+ team playing without managers, % change to get mng decision, +1 hap
 
 Tactics (cards, exchangeable over time)
 * Water-cooler, 1 person from every team is stuck all day discussing and chatting. Teams with management excluded
