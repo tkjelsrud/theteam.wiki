@@ -17,7 +17,8 @@ Main screen is shown as a table or simple 8bit office layout, you drag/drop 3-4 
 **Column 1: Management**, does not directly create value but gives some benefits. Works as a kind of defence, if nobody is on the management post, you are more vulnerable to negative effects.
 
 **Column 2: Production**, place team member here to earn value points "deliver packages" end of round (1=2p, 2=3p, 3=4p). This is the standard choice.
-**Column 3, 4: Support, Slack** Not sure, additional columns to indicate other type of work that may not be required (support), but can lead to customer outrage if not covered long term. Slack would be happiness increment column (no production).
+
+**(Option; Column 3, 4 Support, Slack)** Not sure, additional columns to indicate other type of work that may not be required (support), but can lead to customer outrage if not covered long term. Slack would be happiness increment column (no production).
 
 **0-2 Additional columns** can be Major deliveries or Crisis or Security incidents that has to be "resolved" or consequences. Additional columns can also be meetings, absense or events that "lock" one or more team members in so they are not usable this round.
 
