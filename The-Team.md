@@ -35,10 +35,10 @@ No major events. Your teams did ok. Mng did not intervene, but you got no praise
 * Virus outbreak (one or more team) gets virus after 1-3 rounds
 
 **Top Mng decision:** when top management intervenes, its never good. THis happens because overall performance is low, or because negative effects are cascading. Mng decisions can affect all teams and always require results. "Major deliveries" require several/cross team effort.
-* Major deliverable, can be good, but pressure is on, if you don't get help and deliver, you get issues (-hap). One team is lead on this, and if you have already pissed off other teams, maybe they wont pitch in. The main team gets most of the damage. If resolved, gives most bonus to main team, some to helping teams. Typical 2-3 teams work together. If 5 players total, this does not involve everyone.
+* Major deliverable, can be good, but pressure is on, if you don't get help and deliver, you get issues (-hap). One team is lead on this, and if you have already pissed off other teams, maybe they wont pitch in. The main team gets most of the damage. If resolved, gives most bonus to main team, some to helping teams. Typical 2-3 teams work together. If 5 players total, this does not involve everyone. A player cannot be responsible for more than one major, but several majors can be in play if "space".
 * Meaningless work, 1 person is now locked in this column sorting paper clips for 1-3 rounds (basically, he is useless, no production)
-* Performance reviews, 1 person spend 1 day in HR
-* Pay cuts, happiness decreases
+* Performance reviews, similar to above, 1 person spend 1 day in HR
+* Pay cuts "except management", happiness decreases
 * The reorg, this is really bad and disruptive, can lead to absence or burnouts
 
 **Mng praise** ("smacks" on top of mng decision, signaling it overrides the negatives for your team)
