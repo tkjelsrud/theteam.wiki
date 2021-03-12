@@ -13,6 +13,10 @@ Each turn consist of a organization event (affects all teams), choosing action (
 Ideas
 * Fax machine, improve something
 * Vending machine, improve something
+* Whiteboard, coordination
+* The agile framework, now everyhing is better
+* Consultants (McKinsey), go in and create powerpoints
+* Outsourcing, people scared
 * The PC, its shared, but allows to enter internet
 * Espionage, taking credit, steal from teams
 * Office rage, destroy other team inventory
