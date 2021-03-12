@@ -29,7 +29,7 @@ After all actions; production is summarized and a performance/calculator screen 
 
 No major events. Your teams did ok. Mng did not intervene, but you got no praise either. However, this triggers major/external event (should probably be default, what happens most often).
 
-**External or Neutral event** (this happens if no other event triggers, eg every round = one event?). These events trigger happenings but may not be very positive or negative (at least not short-term)
+**External or Neutral event** (this happens if no other event triggers, eg every round = one event?). These events trigger happenings but may not be very positive or negative (at least not short-term). Other reason for neutral event is if the players columns are already filled with mng decision issues
 * Office/building/infrastructure related events
 * Non-events, typical everyday stuff masked as a major event, has no real effect but gets everyone's attention
 * Major weather events
