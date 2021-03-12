@@ -27,13 +27,17 @@ The main responsible gets most credit, but will need help. The helpers also get 
 Global events are management decisions. Nobody understands why the decided.
 * Major deliverable, can be good, but pressure is on, if you don't get help and deliver, you get issues (-hap)
 * Parked on the managers spot, 1 person spend 1 day in HR
-* 
+* The meeting, 1 person here means 1-2 other people get dragged out (other teams)
+* The workshop, like meeting but 2 people from every other team (heavy)
+
+Tactics
+* Watercooler, 1 person from every team is stuck all day, management stops this from happening (pr team)
+* Install (Fax machine, pc, whiteboard). Person placed: +2 produce
+* Vending machine, +2 hap / round
 
 Ideas
 * Fax machine, improve something
-* Vending machine, improve something
 * Whiteboard, coordination
-* Watercooler, ...
 * Virus, affect to yourself (and other team?), sick members get temporary leave
 * The agile framework, now everything is better
 * Sleep under desks, improve productivity, burnouts
@@ -42,14 +46,14 @@ Ideas
 * Consultants (McKinsey), go in and create powerpoints, creates meetings
 * Outsourcing, people scared, recudes happiness
 * The PC, its shared, but allows to enter internet, increase production 3 turns
-* Espionage, offer assistance, taking credit, steal from teams (production)
+* Espionage, offer assistance, taking credit, steal from teams (production or inventory or office supplies)
 * Office rage, destroy other team inventory (pc or perk)
 * Office romance, between teams, (you loose a person, but so does other team, 1 round)
 * Steamy office romance, other person looses 2 rounds (heavy)
 * Digital fails, unable to use tools, now on paper, loose production
 * Cyber attacks, malware, gave away passwords
 
-* The meeting, 2-X people get pulled out to meet this day (also spreads disease), otherwise they just loose a turn
+
 * Offer assistance, temporary give dude to other player, that player gets production (but can get diseases, or spied), lead decision: can reject send home if sick (and someone is managing/protecting) if no manager the person is in the other persons team this round.
 * Corporate required training, one person sent away 1 round
 
