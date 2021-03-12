@@ -30,7 +30,7 @@ Ideas
 * Vending machine, improve something
 * Whiteboard, coordination
 * Watercooler, ...
-* 
+* Virus, affect to yourself (and other team?), sick members get temporary leave
 * The agile framework, now everything is better
 * Sleep under desks, improve productivity, burnouts
 * Burnouts, people burn out and get sick
