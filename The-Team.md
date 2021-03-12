@@ -55,8 +55,8 @@ Tactics (cards, exchangeable over time)
 * The workshop, like meeting but 2 people from every other team (heavy card)
 
 Concepts
-* Absense or leave, typically if happiness is low or other events, means you loose a person for 1-3 rounds, should be expirenced as heavy burden
-* Burnout, like absense but even worse (however, not permanent)
+* Absense or leave, typically if happiness is low or other events, means you loose a person for 1 round
+* Burnout, like absense but even worse, 3 rounds, should be experienced as a heavy burden
 * Meaningless work (mng decision), you have to work it (one gets stuck 1-2 weeks)
 * Virus, affect to yourself (and other team?), sick members get temporary leave
 * The agile framework, now everything is better, and leads to workshops
