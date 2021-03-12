@@ -23,8 +23,6 @@ Top Mng decision: when top management intervenes, its never good. They can affec
 * Major deliverable, can be good, but pressure is on, if you don't get help and deliver, you get issues (-hap). One team is lead on this, and if you have already pissed off other teams, maybe they wont pitch in. The main team gets most of the damage. If resolved, gives most bonus to main team, some to helping teams. Typical 2-3 teams work together. If 5 players total, this does not involve everyone.
 * Meaningless work, 1 person is now locked in this column sorting paper clips for 1-3 rounds (basically, he is useless, no production)
 * Performance reviews, 1 person spend 1 day in HR
-* The meeting, 1 person here means 1-2 other people get dragged out (other teams)
-* The workshop, like meeting but 2 people from every other team (heavy)
 * The reorg, this is really bad and diruptive, can lead to absence or burnouts
 
 Mng praise
@@ -53,6 +51,8 @@ Tactics (cards, exchangeable over time)
 * Home office, prod +2, hap +1, not affected by sickness
 * Office politics, ...
 * Offer assistance, -1 person (1 week), spreads affects, get inspiration +1 happiness
+* The meeting, placing 1 person here means 1-2 other people get dragged out (from other teams). Basically its negative but affects other more than yourself (but needs to be disruptive enough to be useful, maybe target most producing teams?)
+* The workshop, like meeting but 2 people from every other team (heavy card)
 
 Concepts
 * Absense or leave, typically if happiness is low or other events, means you loose a person for 1-3 rounds, should be expirenced as heavy burden
