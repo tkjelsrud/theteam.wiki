@@ -15,10 +15,12 @@ Choosing actions (placing team members) within ~20 seconds (game configurable): 
 Main screen is shown as a table or simple 8bit office layout, you drag/drop 3-4 team members to the areas (columns/rows). Everyone starts with the normal columns: management, production (more than 1 can be here). New columns can appear because of events.
 
 **Column 1: Management**, does not directly create value but gives some benefits. Works as a kind of defence, if nobody is on the management post, you are more vulnerable to negative effects.
+
 **Column 2: Production**, place team member here to earn value points "deliver packages" end of round (1=2p, 2=3p, 3=4p). This is the standard choice.
+
 **Additional columns** can be Major deliveries or Crisis or Security incidents that has to be "resolved" or consequences.
 
-**Tactics/cards area **(cards, will change over time), these give you bonuses or affect play. They shift after 1-3 turns, or you can "trash" it and a new appears next round. Other fixed options: offer assistance (you lend a person out to other team).
+**Tactics/cards area** (cards, will change over time), these give you bonuses or affect play. They shift after 1-3 turns, or you can "trash" it and a new appears next round. Other fixed options: offer assistance (you lend a person out to other team).
 
 ### End-of turn calculation/status and event
 After all actions; production is summarized and a performance/calculator screen with managers are shown. Are they happy or do they need to make decisions...? Next round (work week) begins with the management decision/praise if any.
