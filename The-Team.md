@@ -19,7 +19,7 @@ After all actions; production is summarized and a performance/calculator screen 
 
 Mng decision: when management intervenes, its never good. They can affect all teams and always require results. "Major deliveries" require several/cross team effort.
 * Major deliverable, can be good, but pressure is on, if you don't get help and deliver, you get issues (-hap)
-* Meaningless work, 1 person is now locked in this column sorting paper clips for 1-3 rounds
+* Meaningless work, 1 person is now locked in this column sorting paper clips for 1-3 rounds (basically, he is useless, no production)
 * Performance reviews, 1 person spend 1 day in HR
 * The meeting, 1 person here means 1-2 other people get dragged out (other teams)
 * The workshop, like meeting but 2 people from every other team (heavy)
