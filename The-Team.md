@@ -18,7 +18,7 @@ Main screen is shown as a table or simple 8bit office layout, you drag/drop 3-4 
 
 **Column 2: Production**, place team member here to earn value points "deliver packages" end of round (1=2p, 2=3p, 3=4p). This is the standard choice.
 
-**Additional columns** can be Major deliveries or Crisis or Security incidents that has to be "resolved" or consequences.
+**Additional columns** can be Major deliveries or Crisis or Security incidents that has to be "resolved" or consequences. Additional columns can also be meetings, absense or events that "lock" one or more team members in so they are not usable this round.
 
 **Tactics/cards area** (cards, will change over time), these give you bonuses or affect play. They shift after 1-3 turns, or you can "trash" it and a new appears next round. Other fixed options: offer assistance (you lend a person out to other team).
 
