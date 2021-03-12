@@ -40,16 +40,17 @@ Triggered events
 * Production 0 this week, mng decision & -1 happiness
 * Happiness 0 this week, 1 absent & +1 happiness
 * Inspiration 4+ productivity this week, chance to get mng praise
-* Long hours, possible burnouts
+* Long hours, total production is over X, possible burnouts | praise
 
 Tactics
 * Water-cooler, 1 person from every team is stuck all day, management stops this from happening (pr team)
 * New supplies (Fax machine, pc, whiteboard). Person placed: +2 produce
 * Vending machine, +2 hap / round
 * Sleep under desks (heavy), +3 product, -2 happiness possible burnouts
-* Fooseball, happiness +2
+* Foosball, happiness +2
 * Home office, prod +2, hap +1, not affected by sickness
 * Office politics, ...
+* Offer assistance, -1 person (1 week), spreads affects, get inspiration +1 happiness
 
 Ideas
 * Virus, affect to yourself (and other team?), sick members get temporary leave
