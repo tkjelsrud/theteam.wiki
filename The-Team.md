@@ -19,6 +19,7 @@ After all actions; production is summarized and a performance/calculator screen 
 
 Mng decision: when management intervenes, its never good. They can affect all teams and always require results. "Major deliveries" require several/cross team effort.
 * Major deliverable, can be good, but pressure is on, if you don't get help and deliver, you get issues (-hap)
+* Meaningless work, 1 person is now locked in this column sorting paper clips for 1-3 rounds
 * Performance reviews, 1 person spend 1 day in HR
 * The meeting, 1 person here means 1-2 other people get dragged out (other teams)
 * The workshop, like meeting but 2 people from every other team (heavy)
@@ -37,20 +38,22 @@ Triggered events, based on all teams performance
 * Production one+ team has 0 this week, %chance for mng decision & -1 happiness (all teams)
 * Happiness one+ team has 0 this week, % 1 absent|sick
 * Inspiration x total happiness, chance to get mng praise
-* Long hours, total production is over X, mng praise + possible burnouts
+* Long hours, the total product is good but its taking its toll. Total production is over X, mng praise + possible burnouts
 * No one is in the lead one+ team, % change to mng decision, +1 hap
 
-Tactics
-* Water-cooler, 1 person from every team is stuck all day, management stops this from happening (pr team)
-* New supplies (Fax machine, pc, whiteboard). Person placed: +2 produce
+Tactics (cards, exchangeable over time)
+* Water-cooler, 1 person from every team is stuck all day discussing and chatting. Teams with management excluded
+* New supplies (different versions: Fax machine, pc, whiteboard, automatic stapler). Increases production this round for this team.
 * Vending machine, +2 hap / round
-* Sleep under desks (heavy), +3 product, -2 happiness possible burnouts
+* Sleep under desks (heavy), +3 product, -2 happiness, possible burnouts
 * Foosball, happiness +2
 * Home office, prod +2, hap +1, not affected by sickness
 * Office politics, ...
 * Offer assistance, -1 person (1 week), spreads affects, get inspiration +1 happiness
 
-Ideas
+Concepts
+* Absense or leave, typically if happiness is low or other events, means you loose a person for 1-3 rounds, should be expirenced as heavy burden
+* Burnout, like absense but even worse (however, not permanent)
 * Meaningless work (mng decision), you have to work it (one gets stuck 1-2 weeks)
 * Virus, affect to yourself (and other team?), sick members get temporary leave
 * The agile framework, now everything is better
