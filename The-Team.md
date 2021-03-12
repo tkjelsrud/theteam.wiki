@@ -12,7 +12,15 @@ Each turn consist of a organization event (affects all teams), choosing action (
 Maybe that you have team members and you assign them duties, balancing production vs coordination (a form of defence) vs mischief (offence)
 Productions need collaboration, get additional points.
 
-Major deliveries require several team effort. Requests come in to team in the backlog. They probably want to work with teams that are nice.
+This screen is shown as a table, you drag/drop team members to the areas (columns). Major deliveries become new colums. Crisis become new columns (working them down give points). You Start with 2-3 columns and it expends dynamically.
+
+Column 1: Management, your own char is best at this (+1) but anyone can be placed here. Does not directly create value but gives some benefits.
+Column 2: Production, place here to earn value points. 1=2p, 2=3p, 3=4p
+Column 3: Support/maintain, 1 is placed here by default, but not doing it can get some consequences (unanswered calls, loose happiness).
+Not focusing on management OR support can get very nasty consequences (risk).
+Column 4: Slack time, 0 by default, improves happiness.
+
+Mng decision: Major deliveries require several team effort. They probably want to work with teams that are nice.
 The main responsible gets most credit, but will need help. The helpers also get a bonus, but if nobody helps, it cannot be completed. Times out and management event happens to the team (bad).
 
 Global events are management decisions. Nobody understands why the decided.
