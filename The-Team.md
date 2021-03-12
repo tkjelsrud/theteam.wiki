@@ -2,8 +2,8 @@ Welcome to the theteam wiki!
 
 The Team. Lofi "card like" mobile game for casual office fun.
 
-Each player represents a team, team name and icon. You are the team lead.
-Style: Outdated/retro teams. Archive cabinet team. Support teams support team. Lost-and-found offices. Central Heating team.
+Each player represents a team, team name and icon. But we work in the same organization (3-5 maybe more teams total). We are on the same side (or are we).
+Style: Outdated/retro office layouts. "Archive cabinet team". Support teams support team. Lost-and-found offices. Central Heating team.
 
 Goal: teams aim to get the most deliveries and earn the most value for the company: The CEO gets millions, a new house and you get a facebook post (value win) OR the teams is so great that you break out, build your own start-up and drive the old company bankrupt (happiness win). Also awards for different attributes: most lazy award (produced least), you had a good life. Most mischief award. 
 
