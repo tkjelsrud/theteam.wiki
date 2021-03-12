@@ -17,6 +17,7 @@ Main screen is shown as a table or simple 8bit office layout, you drag/drop 3-4 
 **Column 1: Management**, does not directly create value but gives some benefits. Works as a kind of defence, if nobody is on the management post, you are more vulnerable to negative effects.
 
 **Column 2: Production**, place team member here to earn value points "deliver packages" end of round (1=2p, 2=3p, 3=4p). This is the standard choice.
+**Column 3, 4: Support, Slack** Not sure, additional columns to indicate other type of work that may not be required (support), but can lead to customer outrage if not covered long term. Slack would be happiness increment column (no production).
 
 **0-2 Additional columns** can be Major deliveries or Crisis or Security incidents that has to be "resolved" or consequences. Additional columns can also be meetings, absense or events that "lock" one or more team members in so they are not usable this round.
 
@@ -50,7 +51,7 @@ Attributes "tags" shown on a players main screen, can affect results this round,
 * Inspiration, +1 happiness every round
 * Conflicts, -1 happiness every round, if in meetings/helping out/workshops, spread to other teams
 * Sickness/virus, like conflicts can be transmitted
-* Ponzi schemes or scams, similar like above, negative and can be transmitted
+* Ponzi schemes or scams, similar like above, negative and can be transmitted, reduces production in teams
 * The intern, team now has +1 person 1-3 weeks (temporary)
 * Reorg, -1 happiness every round, ...
 
@@ -61,8 +62,9 @@ Triggered events, based on all teams performance
 * "No one at the wheel" 1+ team playing without managers, % change to get mng decision, +1 hap
 
 Tactics (cards, exchangeable over time)
+* New supplies (different versions: Fax machine, pc, whiteboard, automatic stapler). Place here to unlock/install an improvement to production for x rounds (2-3 typically). Shown with icon in the production column with + icon indicating you now have a bonus going forward.
+* Negative "supplies", effects on your team either gotten by events or by other players that affect your production column negatively
 * Water-cooler, 1 person from every team is stuck all day discussing and chatting. Teams with management excluded
-* New supplies (different versions: Fax machine, pc, whiteboard, automatic stapler). Place here to unlock/install an improvement to production for x rounds (2-3 typically)
 * Vending machine, +2 hap / round
 * Sleep under desks (heavy), +3 product, -2 happiness, possible burnouts
 * Foosball, happiness +2
