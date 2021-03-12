@@ -40,7 +40,7 @@ Attributes
 Triggered events, based on all teams performance (not all),
 * Production one+ team has 0 this week, %chance for mng decision & -1 happiness (all teams)
 * Happiness one+ team has 0 this week, % 1 absent|sick
-* Inspiration total prod is x-y, chance to get mng praise
+* Inspiration x total happiness, chance to get mng praise
 * Long hours, total production is over X, mng praise + possible burnouts
 * No one is in the lead one+ team, % change to mng decision, +1 hap
 
