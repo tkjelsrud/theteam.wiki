@@ -2,7 +2,7 @@ Welcome to the theteam wiki!
 
 The Team. Lofi "card like" mobile game for casual office fun.
 
-Each player represents a team, team name and icon.
+Each player represents a team, team name and icon. You are the team lead.
 Outdated retro teams. Archive team. Support team support. Left and found offices. Central Heating team.
 
 Goal: teams aim to get the most deliveries and earn the most value for the company. The CEO gets millions and you get a facebook post.
@@ -12,11 +12,15 @@ Each turn consist of a organization event (affects all teams), choosing action (
 Maybe that you have team members and you assign them duties, balancing production vs mischief
 Productions need collaboration, get additional points.
 
+Global events are management decisions. Nobody understands why the decided.
+
 Ideas
 * Fax machine, improve something
 * Vending machine, improve something
 * Whiteboard, coordination
-* The agile framework, now everyhing is better
+* Watercooler, ...
+* 
+* The agile framework, now everything is better
 * Sleep under desks, improve productivity, burnouts
 * Burnouts, people burn out and get sick
 * Software delivery that has a lot of bugs, "donate it"
