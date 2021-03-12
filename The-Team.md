@@ -31,7 +31,7 @@ After all action. A quick animation scrolls through 5-7 days week. The days repr
 No major events. Your teams did ok. Mng did not intervene, but you got no praise either. However, this triggers major/external event (should probably be default, what happens most often).
 
 **External or Neutral event** (this happens if no other event triggers, eg every round = one event?). These events trigger happenings but may not be very positive or negative (at least not short-term). Other reason for neutral event is if the players columns are already filled with mng decision issues
-* Office/building/infrastructure related events
+* Technology. Office now has internet. Event that give permanent bonus or adjustment.
 * Non-events, typical everyday stuff masked as a major event, has no real effect but gets everyone's attention
 * Major weather events
 * Major financial events
