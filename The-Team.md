@@ -6,7 +6,7 @@ Each player represents a team, team name and icon. You are the team lead.
 Outdated retro teams. Archive team. Support team support. Left and found offices. Central Heating team.
 
 Goal: teams aim to get the most deliveries and earn the most value for the company. The CEO gets millions and you get a facebook post.
-OR the teams is so great that you break out, build your own start up and drive the old company bankrupt.
+OR the teams is so great that you break out, build your own start up and drive the old company bankrupt. Most lazy award (produced least), you had a good life.
 
 Each turn consist of a organization event (affects all teams), choosing action (card)
 Maybe that you have team members and you assign them duties, balancing production vs coordination (a form of defence) vs mischief (offence)
