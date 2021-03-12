@@ -19,6 +19,7 @@ Column 2: Production, place here to earn value points. 1=2p, 2=3p, 3=4p
 Column 3: Support/maintain, 1 is placed here by default, but not doing it can get some consequences (unanswered calls, loose happiness).
 Not focusing on management OR support can get very nasty consequences (risk).
 Column 4: Slack time, 0 by default, improves happiness.
+Below columns are tactics (cards), these give you bonuses or affect play. They shift after 1-3 turns, or you can "trash" it and a new appears next round.
 
 Mng decision: Major deliveries require several team effort. They probably want to work with teams that are nice.
 The main responsible gets most credit, but will need help. The helpers also get a bonus, but if nobody helps, it cannot be completed. Times out and management event happens to the team (bad).
