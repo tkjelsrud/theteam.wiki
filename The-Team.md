@@ -9,6 +9,7 @@ Goal: teams aim to get the most deliveries and earn the most value for the compa
 OR the teams is so great that you break out, build your own start up and drive the old company bankrupt.
 
 Each turn consist of a organization event (affects all teams), choosing action (card)
+Maybe that you have team members and you assign them duties, balancing production vs mischief
 
 Ideas
 * Fax machine, improve something
@@ -17,6 +18,7 @@ Ideas
 * The agile framework, now everyhing is better
 * Sleep under desks, improve productivity, burnouts
 * Burnouts, people burn out and get sick
+* Software delivery that has a lot of bugs, "donate it"
 * Consultants (McKinsey), go in and create powerpoints
 * Outsourcing, people scared
 * The PC, its shared, but allows to enter internet
