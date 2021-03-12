@@ -39,7 +39,7 @@ Attributes
 Triggered events
 * Production 0 this week, mng decision & -1 happiness
 * Happiness 0 this week, 1 absent & +1 happiness
-* Inspiration <some threshold>, chance to get mng praise
+* Inspiration : <some threshold>, chance to get mng praise
 
 Tactics
 * Water-cooler, 1 person from every team is stuck all day, management stops this from happening (pr team)
