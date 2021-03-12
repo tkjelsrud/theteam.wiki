@@ -13,6 +13,7 @@ Maybe that you have team members and you assign them duties, balancing productio
 Productions need collaboration, get additional points.
 
 Major deliveries require several team effort. Requests come in to team in the backlog. They probably want to work with teams that are nice.
+The main responsible gets most credit, but will need help. The helpers also get a bonus, but if nobody helps, it cannot be completed. Times out and management event happens to the team (bad).
 
 Global events are management decisions. Nobody understands why the decided.
 
