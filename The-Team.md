@@ -12,8 +12,8 @@ Each turn, starts off with 0-1 organisation event (affects all teams) Then: choo
 Main screen is shown as a table or simple 8bit office layout, you drag/drop 3-4 team members to the areas (columns/rows). Everyone starts with the normal columns: management, production (more than 1 can be here). New columns can appear because of events, like: Major deliveries (cross team) become new column. Crisis become new columns (working them down to remove, if you don't: consequences). 
 
 Column 1: Management, your own char is best at this (+1) but anyone can be placed here. Does not directly create value but gives some benefits. Works as a kind of defence, if nobody is on the management post, you are more vulnerable to negative effects.
-Column 2: Production, place here to earn value points "deliver packages". 1=2p, 2=3p, 3=4p
-Below columns are tactics (cards), these give you bonuses or affect play. They shift after 1-3 turns, or you can "trash" it and a new appears next round.
+Column 2: Production, place here to earn value points "deliver packages". 1=2p, 2=3p, 3=4p This is the standard choice.
+Below columns are tactics (cards, will change over time), these give you bonuses or affect play. They shift after 1-3 turns, or you can "trash" it and a new appears next round.
 
 After all actions; production is summarized and a performance/calculator screen with managers are shown. Are they happy or do they need to make decisions...? Next round begins with the management decision/praise if any.
 
