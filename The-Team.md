@@ -3,12 +3,11 @@ Welcome to the theteam wiki!
 The Team. Lofi "card like" mobile game for casual office fun.
 
 Each player represents a team, team name and icon. You are the team lead.
-Outdated retro teams. Archive team. Support team support. Left and found offices. Central Heating team.
+Style: Outdated/retro teams. Archive cabinet team. Support teams support team. Lost-and-found offices. Central Heating team.
 
-Goal: teams aim to get the most deliveries and earn the most value for the company. The CEO gets millions and you get a facebook post.
-OR the teams is so great that you break out, build your own start up and drive the old company bankrupt. Most lazy award (produced least), you had a good life.
+Goal: teams aim to get the most deliveries and earn the most value for the company: The CEO gets millions and you get a facebook post (value win) OR the teams is so great that you break out, build your own start up and drive the old company bankrupt (happiness win). Most lazy award (produced least), you had a good life. Most mischief.
 
-Each turn consist of a organization event (affects all teams), choosing actions (placing team members), balancing production vs coordination (a form of defence) vs tactics/mischief (offence). Some work tasks may require help from other teams.
+Each turn consist of 0-1 organisation event (affects all teams), choosing actions (placing team members), balancing production vs coordination (a form of defence) vs tactics/mischief (offence). Some work tasks may require help from other teams.
 
 Main screen is shown as a table or simple 8bit office layout, you drag/drop 3-4 team members to the areas (columns/rows). Major deliveries (cross team) become new column. Crisis become new columns (working them down to remove, if you don't: consequences). Everyone starts with the normal columns: management, production.
 
@@ -21,6 +20,9 @@ Mng decision: when management intervenes, its never good. They can affect all te
 * Performance reviews, 1 person spend 1 day in HR
 * The meeting, 1 person here means 1-2 other people get dragged out (other teams)
 * The workshop, like meeting but 2 people from every other team (heavy)
+
+Mng praise
+* Like decision, but more positive. Only for the team that did something well. Will also protect them from negatives in above decision.
 
 Attributes
 * Inspiration, +1 happiness every round
