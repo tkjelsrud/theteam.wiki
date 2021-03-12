@@ -5,7 +5,7 @@ The Team. Lofi "card like" mobile game for casual office fun.
 Each player represents a team, team name and icon. You are the team lead.
 Style: Outdated/retro teams. Archive cabinet team. Support teams support team. Lost-and-found offices. Central Heating team.
 
-Goal: teams aim to get the most deliveries and earn the most value for the company: The CEO gets millions and you get a facebook post (value win) OR the teams is so great that you break out, build your own start up and drive the old company bankrupt (happiness win). Most lazy award (produced least), you had a good life. Most mischief.
+Goal: teams aim to get the most deliveries and earn the most value for the company: The CEO gets millions, a new house and you get a facebook post (value win) OR the teams is so great that you break out, build your own start-up and drive the old company bankrupt (happiness win). Also awards for different attributes: most lazy award (produced least), you had a good life. Most mischief award. 
 
 Each turn, starts off with 0-1 organisation event (affects all teams) Then: choosing actions (placing team members) within ~20 seconds (configurable): balancing production vs coordination (a form of defence) vs tactics/mischief (offence). Some work tasks may require help from other teams.
 
